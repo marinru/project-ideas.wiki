@@ -4,10 +4,27 @@ The list is intended for any programmer who wishes to try their hand at a comple
 
 ## Network Apps
 
-Idea              | Description
-------------------|------------
-Telnet/SSH client |
-P2P file sharing  | 
-P2P Chat          | 
-IRC server/client |
-Web server        |
+Idea                        | Description
+----------------------------|------------
+Telnet/SSH client           |
+P2P file sharing            | 
+P2P Chat                    | 
+IRC server/client           |
+Web server                  |
+Collaboration whiteboard    |
+SIP client                  |
+
+## Utilities
+
+Idea                        | Description
+----------------------------|------------
+Bulk file renamer           | 
+File backup/synchronization |
+
+## Educational
+
+Idea                        | Description
+----------------------------|------------
+Morse code trainer          | 
+RegEx playground            | 
+XPath playground            | 
