@@ -28,3 +28,12 @@ Idea                        | Description
 Morse code trainer          | 
 RegEx playground            | 
 XPath playground            | 
+
+## Editors
+
+Idea                        | Description
+----------------------------|------------
+ICO/CUR/ANI                 | 
+MIDI                        | 
+EXE resources               | 
+Markdown                    |
