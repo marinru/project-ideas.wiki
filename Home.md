@@ -13,6 +13,8 @@ IRC server/client           |
 Web server                  |
 Collaboration whiteboard    |
 SIP client                  |
+Port scanner                |
+Remote desktop              |
 
 ## Utilities
 
@@ -20,6 +22,7 @@ Idea                        | Description
 ----------------------------|------------
 Bulk file renamer           | 
 File backup/synchronization |
+Game cheater (Artmoney)     |
 
 ## Educational
 
